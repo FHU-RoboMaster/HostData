@@ -69,13 +69,13 @@ Configuration parameters:
 
 ## 4. 配置示例 / Configuration Example
 
-`xrobot instance add QDU-Robomaster/HostData` 写入的实例，`cmd` 填写为 `QDU-Robomaster/CMD` 实例的 id，该实例在 `modules:` 中排在本实例之前。Topic 名称与上位机链路使用的名称一致；示例中的 `fire_notify` 与 Dart 订阅的发射命令 Topic 名称相同。
+`xrobot instance add FHU-RoboMaster/HostData` 写入的实例，`cmd` 填写为 `FHU-RoboMaster/CMD` 实例的 id，该实例在 `modules:` 中排在本实例之前。Topic 名称与上位机链路使用的名称一致；示例中的 `fire_notify` 与 Dart 订阅的发射命令 Topic 名称相同。
 
-An instance written by `xrobot instance add QDU-Robomaster/HostData`, with `cmd` set to the id of the `QDU-Robomaster/CMD` instance, which is listed before this instance in `modules:`. The Topic names match the names used by the host link; `fire_notify` in the example is the fire command Topic name that Dart subscribes to.
+An instance written by `xrobot instance add FHU-RoboMaster/HostData`, with `cmd` set to the id of the `FHU-RoboMaster/CMD` instance, which is listed before this instance in `modules:`. The Topic names match the names used by the host link; `fire_notify` in the example is the fire command Topic name that Dart subscribes to.
 
 ```yaml
 modules:
-  - module: QDU-Robomaster/HostData
+  - module: FHU-RoboMaster/HostData
     id: hostdata
     args:
       - cmd: cmd
@@ -88,14 +88,14 @@ modules:
 
 依赖：
 
-- `QDU-Robomaster/CMD`：`CMD::Data` 类型与 `FeedAI()` 入口。
+- `FHU-RoboMaster/CMD`：`CMD::Data` 类型与 `FeedAI()` 入口。
 - LibXR。
 
 硬件：无。
 
 Dependencies:
 
-- `QDU-Robomaster/CMD`: the `CMD::Data` type and the `FeedAI()` entry.
+- `FHU-RoboMaster/CMD`: the `CMD::Data` type and the `FeedAI()` entry.
 - LibXR.
 
 Hardware: none.

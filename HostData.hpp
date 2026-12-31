@@ -4,7 +4,7 @@
 /* === MODULE MANIFEST V2 ===
 module_description: 上位机数据接入模块：把上位机发来的云台目标、底盘速度和发射命令汇总为 CMD 的 AI 控制数据 / Host data Module that combines the gimbal target, chassis speed and fire command from the host into AI control data for CMD
 depends:
-- id: QDU-Robomaster/CMD
+- id: FHU-RoboMaster/CMD
   ref: same-or-dev
 === END MANIFEST === */
 // clang-format on
